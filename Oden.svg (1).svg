@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Grafika (https://www.grafika.cc/) -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2048" height="2047.91" viewBox="0 0 1111 1111" preserveAspectRatio="xMidYMid meet" id="Oden.svg">
+	<defs>
+		<mask id="mask_1" mask-type="alpha">
+			<path d="M113 749 Q103 739 97 705.5 Q91 672 88.5 625 Q86 578 86.5 526 Q87 474 90 425.5 Q93 377 98 341.5 Q103 306 109 293 Q111 288 133 302 Q155 316 190.5 344.5 Q226 373 269 410 Q312 447 357 487.5 Q402 528 443.5 567.5 Q485 607 516.5 639.5 Q548 672 565 692.5 Q582 713 577 715 Q558 727 519.5 737 Q481 747 432 754.5 Q383 762 331.5 765.5 Q280 769 234 769 Q188 769 155.5 764 Q123 759 113 749 Z" id="tx-c0" style="fill:white;" />
+		</mask>
+		<radialGradient id="gradient_1" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(288, 0, 0, 288, -603, 202)" cx="0" cy="0" r="1">
+			<stop offset="0%" stop-color="#968780" stop-opacity="1" />
+			<stop offset="33.2%" stop-color="#91827B" stop-opacity="1" />
+			<stop offset="71.8%" stop-color="#84756D" stop-opacity="1" />
+			<stop offset="100%" stop-color="#75675E" stop-opacity="1" />
+		</radialGradient>
+		<mask id="mask_2" mask-type="alpha">
+			<path d="M611 660 Q613 663 605.5 676 Q598 689 589 701.5 Q580 714 577 715 Q573 716 559.5 707 Q546 698 524 681 Q523 680 516 683.5 Q509 687 508 686 Q507 686 512 680.5 Q517 675 516 674 Q503 664 487.5 651.5 Q472 639 456 625 Q455 624 450.5 626.5 Q446 629 445 628 Q444 627 446 622.5 Q448 618 447 617 Q428 601 408 583.5 Q388 566 367 547 Q367 546 364 548.5 Q361 551 360 550 Q359 549 360.5 545.5 Q362 542 361 542 Q345 527 328 511.5 Q311 496 294 481 Q293 480 287 484.5 Q281 489 280 488 Q279 488 283.5 481.5 Q288 475 287 474 Q256 445 226 417 Q225 416 221 417.5 Q217 419 216 418 Q215 417 217 413.5 Q219 410 218 409 Q186 378 163 356 Q162 354 156.5 359.5 Q151 365 150 364 Q148 362 151 354 Q154 346 153 345 Q132 324 120 310 Q108 296 109 293 Q109 290 124.5 280.5 Q140 271 155 263 Q170 255 172 256 Q192 270 221 294 Q223 295 220 297.5 Q217 300 219 301 Q221 303 227.5 303.5 Q234 304 236 306 Q251 318 260.5 326.5 Q270 335 287 349 Q288 350 286.5 353 Q285 356 286 357 Q288 359 291.5 358 Q295 357 298 359 Q341 397 392.5 444.5 Q444 492 486 532 Q488 533 488.5 539 Q489 545 490 547 Q492 548 494 545 Q496 542 498 543 Q525 570 551 597 Q552 598 552.5 602.5 Q553 607 554 608 Q555 609 557 607 Q559 605 560 606 Q588 635 611 660 Z" id="tx-c2" style="fill:white;" />
+		</mask>
+		<radialGradient id="gradient_2" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(312, 0, 0, 312, 600, 526)" cx="0" cy="0" r="1">
+			<stop offset="0%" stop-color="#363231" stop-opacity="1" />
+			<stop offset="43.9%" stop-color="#534B46" stop-opacity="1" />
+			<stop offset="100%" stop-color="#75675E" stop-opacity="1" />
+		</radialGradient>
+		<mask id="mask_3" mask-type="alpha">
+			<path d="M460 746 Q457 747 422.5 721.5 Q388 696 333.5 650.5 Q279 605 216 543 Q153 481 94 408 Q172 490 240.5 553 Q309 616 359.5 659 Q410 702 437 724 Q464 746 460 746 Z M342 763 Q340 763 315 745.5 Q290 728 251.5 696 Q213 664 170 619 Q127 574 88 520 Q158 602 217.5 655.5 Q277 709 311.5 735.5 Q346 762 342 763 Z" id="tx-c4" style="fill:white;" />
+		</mask>
+		<mask id="mask_4" mask-type="alpha">
+			<path d="M521 679 Q521 681 501 695 Q481 709 441.5 728 Q402 747 345 764 Q404 743 443 721.5 Q482 700 501 687 Q520 674 521 679 Z" id="tx-c5" style="fill:white;" />
+		</mask>
+		<mask id="mask_5" mask-type="alpha">
+			<path d="M553 610 Q555 610 550.5 620.5 Q546 631 539 643.5 Q532 656 526.5 666 Q521 676 521 676 Q521 676 525 665.5 Q529 655 534.5 641.5 Q540 628 545 618 Q550 608 553 610 Z M490 549 Q492 550 486.5 560.5 Q481 571 473 585 Q465 599 459 609.5 Q453 620 453 620 Q453 620 457.5 608.5 Q462 597 468.5 582.5 Q475 568 481 557.5 Q487 547 490 549 Z M423 482 Q424 483 415.5 492.5 Q407 502 395.5 514 Q384 526 374.5 535 Q365 544 365 544 Q365 544 373 534 Q381 524 391.5 511 Q402 498 411.5 489 Q421 480 423 482 Z M352 412 Q353 413 344 423 Q335 433 323 445.5 Q311 458 301.5 467.5 Q292 477 292 477 Q292 477 300.5 466.5 Q309 456 320 442.5 Q331 429 340 419.5 Q349 410 352 412 Z M286 357 Q287 358 277 367 Q267 376 254 387 Q241 398 231 406 Q221 414 221 414 Q221 414 230 404.5 Q239 395 251 383 Q263 371 273.5 362.5 Q284 354 286 357 Z M218 302 Q219 303 210 311 Q201 319 188.5 328 Q176 337 166.5 344 Q157 351 157 351 Q157 351 165.5 343 Q174 335 185.5 324.5 Q197 314 206.5 307 Q216 300 218 302 Z" id="tx-c6" style="fill:white;" />
+		</mask>
+		<mask id="mask_6" mask-type="alpha">
+			<path d="M451 624 Q452 627 427 647.5 Q402 668 354 699.5 Q306 731 236 768 Q307 725 354.5 690 Q402 655 425.5 636.5 Q449 618 451 624 Z M365 546 Q366 548 350.5 567.5 Q335 587 306 617.5 Q277 648 238 685.5 Q199 723 154 761 Q214 704 260.5 652.5 Q307 601 335 571 Q363 541 365 546 Z M156 353 Q152 352 132 391 Q112 430 87 515 Q119 427 140.5 390.5 Q162 354 156 353 Z M220 413 Q216 412 180 457 Q144 502 89 607 Q132 536 163.5 494 Q195 452 210.5 433.5 Q226 415 220 413 Z M291 477 Q289 476 271.5 493.5 Q254 511 226.5 543 Q199 575 165.5 617 Q132 659 98 708 Q150 643 196 591.5 Q242 540 269.5 509.5 Q297 479 291 477 Z" id="tx-c7" style="fill:white;" />
+		</mask>
+		<mask id="mask_7" mask-type="alpha">
+			<path d="M236 768 Q234 768 210 751.5 Q186 735 153 703.5 Q120 672 91 629 Q131 676 165.5 706.5 Q200 737 219.5 752 Q239 767 236 768 Z" id="tx-c8" style="fill:white;" />
+		</mask>
+		<mask id="mask_8" mask-type="alpha">
+			<path d="M426 541 Q420 547 403.5 539 Q387 531 368 514.5 Q349 498 332.5 479 Q316 460 308 444 Q300 428 307 421 Q314 415 330 423 Q346 431 365 447.5 Q384 464 400.5 483 Q417 502 425 518 Q433 534 426 541 Z" id="tx-c9" style="fill:white;" />
+		</mask>
+		<radialGradient id="gradient_3" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(84, 0, 0, 84, -600, 308)" cx="0" cy="0" r="1">
+			<stop offset="34.6%" stop-color="#403528" stop-opacity="0.501960784313725" />
+			<stop offset="54%" stop-color="#342A1F" stop-opacity="0.270588235294118" />
+			<stop offset="76.8%" stop-color="#2B2218" stop-opacity="0" />
+		</radialGradient>
+		<mask id="mask_9" mask-type="alpha">
+			<path d="M400 500 Q396 503 386 497 Q376 491 365.5 480.5 Q355 470 349 460 Q343 450 347 446 L455 339 Q459 335 469 341.5 Q479 348 489.5 358.5 Q500 369 506.5 379 Q513 389 509 392 L400 500 Z" id="tx-c11" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_4" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-27.0000000000038, -27.0000000000035, 27.0000000000035, -27.0000000000038, 428.000000000004, 419.000000000003)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#FFBE5C" stop-opacity="1" />
+			<stop offset="27.7%" stop-color="#FFDCAB" stop-opacity="1" />
+			<stop offset="28.2%" stop-color="#FEDAA9" stop-opacity="1" />
+			<stop offset="38.2%" stop-color="#F3C284" stop-opacity="1" />
+			<stop offset="48.6%" stop-color="#E9AD65" stop-opacity="1" />
+			<stop offset="59.5%" stop-color="#E29D4E" stop-opacity="1" />
+			<stop offset="71.1%" stop-color="#DD923D" stop-opacity="1" />
+			<stop offset="83.9%" stop-color="#DA8B33" stop-opacity="1" />
+			<stop offset="100%" stop-color="#D98930" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_10" mask-type="alpha">
+			<path d="M495 406 L441 353 L347 446 Q342 450 348 460.5 Q354 471 364.5 481.5 Q375 492 385 498 Q395 504 400 500 L495 406 Z" id="tx-c13" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_5" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-123.748992919924, 123.249999999999, -123.249999999999, -123.748992919924, 488.251007080081, 358.250000000001)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="77.6%" stop-color="#FFBE5C" stop-opacity="0" />
+			<stop offset="100%" stop-color="#A65900" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_11" mask-type="alpha">
+			<path d="M344 193 Q351 180 354.5 168.5 Q358 157 369 147 Q378 138 392 133 Q406 128 417 123 Q428 116 437.5 110.5 Q447 105 458 102 Q470 98 483.5 101.5 Q497 105 509 103 Q521 101 533 102 Q545 103 558 105 Q570 108 582.5 109.5 Q595 111 606 119 Q616 126 628 129 Q640 132 649 141 Q657 150 665.5 159 Q674 168 685 175 Q698 182 705 194.5 Q712 207 722 217 Q734 227 736.5 242 Q739 257 745 270 Q751 283 756.5 296.5 Q762 310 760 324 Q757 338 760 353 Q763 368 761 382 Q758 396 750.5 403.5 Q743 411 743 426 Q744 440 734.5 449.5 Q725 459 713 468 Q703 475 695 488 Q687 501 675 505 Q663 510 648 516 Q633 522 620 521 Q607 521 599.5 526.5 Q592 532 580 533 Q567 534 553.5 535 Q540 536 528 531 Q517 527 503 526 Q489 525 477 520 Q466 515 456 505.5 Q446 496 435 488 Q425 482 415.5 478.5 Q406 475 395 461 Q386 449 374.5 439.5 Q363 430 356 418 Q349 405 338 391 Q327 377 323 364 Q318 350 319.5 335 Q321 320 320 306 Q318 291 316.5 277 Q315 263 318 249 Q320 235 328.5 220 Q337 205 344 193 Z" id="tx-c15" style="fill:white;" />
+		</mask>
+		<radialGradient id="gradient_6" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(214, 0, 0, 214, -651, -145)" cx="0" cy="0" r="1">
+			<stop offset="0%" stop-color="#F0C581" stop-opacity="1" />
+			<stop offset="15.3%" stop-color="#EABE7C" stop-opacity="1" />
+			<stop offset="37.1%" stop-color="#DAAC6D" stop-opacity="1" />
+			<stop offset="62.8%" stop-color="#BE8D55" stop-opacity="1" />
+			<stop offset="91.2%" stop-color="#996334" stop-opacity="1" />
+			<stop offset="100%" stop-color="#8C5429" stop-opacity="1" />
+		</radialGradient>
+		<mask id="mask_12" mask-type="alpha">
+			<path d="M565 161 Q538 154 524 156 Q510 158 502.5 163.5 Q495 169 489 170.5 Q483 172 472 164 Q480 168 486 163.5 Q492 159 501 154 Q510 149 525 149 Q540 149 565 161 Z M696 400 Q711 376 710 361 Q709 346 705 335.5 Q701 325 707 314 Q705 320 709.5 328.5 Q714 337 718 347.5 Q722 358 718.5 371 Q715 384 696 400 Z M658 206 Q635 186 620 184.5 Q605 183 594.5 185 Q584 187 573 179 Q580 182 588.5 179 Q597 176 607.5 174 Q618 172 630.5 178 Q643 184 658 206 Z M699 283 Q704 259 702 246.5 Q700 234 695 226.5 Q690 219 686.5 213 Q683 207 684 197 Q684 204 691 209 Q698 214 704.5 221.5 Q711 229 711.5 243 Q712 257 699 283 Z M588 238 Q563 221 548 221 Q533 221 522.5 224.5 Q512 228 501 221 Q508 224 516 219.5 Q524 215 534 212 Q544 209 557.5 213.5 Q571 218 588 238 Z M518 255 Q492 264 483.5 276 Q475 288 471.5 298.5 Q468 309 457 314 Q462 310 464 301 Q466 292 470 281.5 Q474 271 484.5 263 Q495 255 518 255 Z M415 430 Q433 451 446.5 458.5 Q460 466 470.5 468 Q481 470 489.5 472 Q498 474 506 482 Q499 477 489 478 Q479 479 467 478 Q455 477 442 467 Q429 457 415 430 Z M441 223 Q419 236 409.5 248 Q400 260 397.5 270.5 Q395 281 392 289.5 Q389 298 380 304 Q386 299 386 288.5 Q386 278 387.5 265.5 Q389 253 400.5 241.5 Q412 230 441 223 Z M358 329 Q357 356 362 370.5 Q367 385 374.5 394 Q382 403 387.5 410.5 Q393 418 394 429 Q392 421 383.5 414.5 Q375 408 365.5 399 Q356 390 352.5 374 Q349 358 358 329 Z M532 485 Q556 488 569.5 484 Q583 480 591.5 473.5 Q600 467 608 462.5 Q616 458 628 460 Q619 460 611.5 466.5 Q604 473 594.5 480.5 Q585 488 570.5 490.5 Q556 493 532 485 Z M641 375 Q630 400 617.5 406.5 Q605 413 594.5 415.5 Q584 418 578 432 Q583 425 591.5 423 Q600 421 610 418.5 Q620 416 628.5 406.5 Q637 397 641 375 Z M529 393 Q510 406 497 406.5 Q484 407 474 402.5 Q464 398 455.5 395.5 Q447 393 437 400 Q445 396 454 401.5 Q463 407 473.5 412.5 Q484 418 497.5 415.5 Q511 413 529 393 Z M537 338 Q517 352 503.5 349.5 Q490 347 480.5 342.5 Q471 338 460 346 Q466 343 474 347 Q482 351 491.5 355 Q501 359 512.5 356.5 Q524 354 537 338 Z M700 429 Q691 450 680.5 454 Q670 458 661 459 Q652 460 647 471 Q652 463 663.5 464 Q675 465 686 459.5 Q697 454 700 429 Z M676 313 Q652 313 639.5 306.5 Q627 300 620 291.5 Q613 283 606 277 Q599 271 586 270 Q596 272 601.5 281 Q607 290 614.5 300 Q622 310 636 314.5 Q650 319 676 313 Z M365 218 Q368 194 377 183.5 Q386 173 396 169 Q406 165 413.5 160 Q421 155 423 143 Q420 151 410 154 Q400 157 388.5 161.5 Q377 166 369.5 178 Q362 190 365 218 Z" id="tx-c17" style="fill:white;" />
+		</mask>
+		<mask id="mask_13" mask-type="alpha">
+			<path d="M647 449 Q663 427 665.5 413 Q668 399 665.5 389.5 Q663 380 663 373.5 Q663 367 675 361 Q668 366 670.5 373.5 Q673 381 675.5 392 Q678 403 673 417.5 Q668 432 647 449 Z M398 354 Q401 385 411 398.5 Q421 412 431 419.5 Q441 427 442 440 Q440 433 431 428 Q422 423 412.5 415.5 Q403 408 398 394 Q393 380 398 354 Z M589 502 Q620 507 633.5 500.5 Q647 494 654 486.5 Q661 479 675 480 Q667 480 662 487.5 Q657 495 650 503 Q643 511 629 512.5 Q615 514 589 502 Z M464 490 Q487 503 501 505.5 Q515 508 523.5 506 Q532 504 539.5 502.5 Q547 501 557 506 Q549 503 542.5 508 Q536 513 527 516.5 Q518 520 503 515.5 Q488 511 464 490 Z M546 414 Q572 399 577 385.5 Q582 372 582.5 361 Q583 350 594 343 Q589 348 590 357.5 Q591 367 590.5 378 Q590 389 581 398.5 Q572 408 546 414 Z M523 131 Q496 129 481.5 133.5 Q467 138 459 144.5 Q451 151 444 156.5 Q437 162 426 162 Q434 161 439.5 152.5 Q445 144 452.5 135 Q460 126 476.5 123.5 Q493 121 523 131 Z M672 292 Q662 266 651 253.5 Q640 241 629 235 Q618 229 609.5 223.5 Q601 218 596 207 Q601 215 612 218 Q623 221 636 227 Q649 233 659 247.5 Q669 262 672 292 Z M649 181 Q627 160 611.5 153 Q596 146 584.5 145 Q573 144 563.5 143 Q554 142 545 133 Q553 139 563.5 137 Q574 135 587 134.5 Q600 134 615.5 143 Q631 152 649 181 Z M418 192 Q397 203 388.5 214 Q380 225 377 236 Q374 247 370.5 255.5 Q367 264 357 270 Q364 265 365.5 254 Q367 243 370 231 Q373 219 383 208 Q393 197 418 192 Z M432 357 Q422 336 420.5 323.5 Q419 311 422 302 Q425 293 426.5 285 Q428 277 423 266 Q426 275 422 283 Q418 291 414.5 300.5 Q411 310 413.5 323.5 Q416 337 432 357 Z M459 229 Q471 208 482.5 202.5 Q494 197 504.5 197 Q515 197 524 196 Q533 195 539 185 Q533 192 522.5 190 Q512 188 500 187 Q488 186 477 194 Q466 202 459 229 Z M596 311 Q571 318 559 312 Q547 306 539 298 Q531 290 518 294 Q525 293 531.5 300 Q538 307 545.5 314 Q553 321 565 322 Q577 323 596 311 Z M346 343 Q334 321 337 310 Q340 299 344.5 291 Q349 283 343 271 Q346 278 341.5 284 Q337 290 333 298 Q329 306 330.5 316.5 Q332 327 346 343 Z M579 451 Q556 459 541.5 456.5 Q527 454 516.5 448 Q506 442 497 438 Q488 434 476 438 Q485 436 494.5 443 Q504 450 515 457.5 Q526 465 541.5 465.5 Q557 466 579 451 Z M718 267 Q735 289 737.5 304 Q740 319 736.5 329.5 Q733 340 731.5 349.5 Q730 359 739 371 Q734 361 738.5 351.5 Q743 342 747.5 330 Q752 318 747 303 Q742 288 718 267 Z" id="tx-c18" style="fill:white;" />
+		</mask>
+		<mask id="mask_14" mask-type="alpha">
+			<path d="M701.47 269.59 Q695.47 275.59 678.97 267.59 Q662.47 259.59 643.47 243.09 Q624.47 226.59 607.97 207.59 Q591.47 188.59 583.47 172.59 Q575.47 156.59 582.47 149.59 Q589.47 143.59 605.47 151.59 Q621.47 159.59 640.47 176.09 Q659.47 192.59 675.97 211.59 Q692.47 230.59 700.47 246.59 Q708.47 262.59 701.47 269.59 Z" id="tx-c19" style="fill:white;" />
+		</mask>
+		<radialGradient id="gradient_7" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(84, 0, 0, 84, -600, 309)" cx="0" cy="0" r="1">
+			<stop offset="34.6%" stop-color="#2E1800" stop-opacity="0.501960784313725" />
+			<stop offset="37.4%" stop-color="#3B1F00" stop-opacity="0.466666666666667" />
+			<stop offset="50.8%" stop-color="#723D00" stop-opacity="0.309803921568627" />
+			<stop offset="62.2%" stop-color="#9B5300" stop-opacity="0.172549019607843" />
+			<stop offset="71.3%" stop-color="#B46000" stop-opacity="0.0666666666666667" />
+			<stop offset="76.8%" stop-color="#BD6500" stop-opacity="0" />
+		</radialGradient>
+		<mask id="mask_15" mask-type="alpha">
+			<path d="M675 228 Q672 232 662 225.5 Q652 219 641.5 208.5 Q631 198 624.5 188.5 Q618 179 622 175 L731 68 Q735 64 744.5 70 Q754 76 765 86.5 Q776 97 782 107 Q788 117 784 121 L675 228 Z" id="tx-c21" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_8" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-26.9999999999877, -26.9999999999977, 26.9999999999977, -26.9999999999877, 702.999999999988, 147.999999999998)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#FFBE5C" stop-opacity="1" />
+			<stop offset="27.7%" stop-color="#FFDCAB" stop-opacity="1" />
+			<stop offset="28.2%" stop-color="#FEDAA9" stop-opacity="1" />
+			<stop offset="38.2%" stop-color="#F3C284" stop-opacity="1" />
+			<stop offset="48.6%" stop-color="#E9AD65" stop-opacity="1" />
+			<stop offset="59.5%" stop-color="#E29D4E" stop-opacity="1" />
+			<stop offset="71.1%" stop-color="#DD923D" stop-opacity="1" />
+			<stop offset="83.9%" stop-color="#DA8B33" stop-opacity="1" />
+			<stop offset="100%" stop-color="#D98930" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_16" mask-type="alpha">
+			<path d="M770.47 134.59 L716.47 81.59 L622.47 174.59 Q617.47 178.59 623.47 189.09 Q629.47 199.59 639.97 210.09 Q650.47 220.59 660.47 226.59 Q670.47 232.59 675.47 228.59 L770.47 134.59 Z" id="tx-c23" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_9" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-123.748992919924, 123.249999999999, -123.249999999999, -123.748992919924, 763.720001220706, 86.8439941406264)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="77.6%" stop-color="#FFBE5C" stop-opacity="0" />
+			<stop offset="100%" stop-color="#A65900" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_17" mask-type="alpha">
+			<path d="M527 -67 Q531 -71 541 -82.5 Q551 -94 564 -107.5 Q577 -121 588.5 -131 Q600 -141 606 -141 Q617 -141 625.5 -128.5 Q634 -116 646 -114 Q654 -114 659.5 -105.5 Q665 -97 671 -88 Q677 -79 687 -77 Q697 -75 703 -65 Q709 -55 716 -44.5 Q723 -34 733 -30 Q749 -24 761 -8 Q773 8 788 15 Q803 23 812.5 41 Q822 59 837 66 Q856 75 865 86 Q874 97 881 106.5 Q888 116 900 117 Q921 120 929 130 Q937 140 940 150.5 Q943 161 950 164 Q968 170 980.5 186 Q993 202 1010 210 Q1022 216 1019 231.5 Q1016 247 1016 256 Q1016 265 1011.5 276.5 Q1007 288 998 295 Q990 302 982 315 Q974 328 960 335 Q946 343 934 352.5 Q922 362 897 364 Q884 365 873.5 357.5 Q863 350 851 340 Q840 329 828 323.5 Q816 318 807 306 Q791 285 774.5 279.5 Q758 274 750 260 Q745 250 737.5 246 Q730 242 721 236 Q712 230 703 215 Q696 203 686.5 197 Q677 191 666.5 184.5 Q656 178 645 164 Q634 149 621.5 143.5 Q609 138 596.5 132 Q584 126 572 110 Q559 94 548.5 88.5 Q538 83 528.5 78 Q519 73 508 58 Q498 43 487 37 Q476 31 468 27 Q460 23 459 15 Q458 8 466.5 -4 Q475 -16 488 -29 Q501 -42 512 -52.5 Q523 -63 527 -67 Z" id="tx-c24" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_10" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-81.2237548828151, 90.2485961914059, -90.2485961914059, -81.2237548828151, 753.77624511719, 123.248596191406)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#87765F" stop-opacity="1" />
+			<stop offset="8.1%" stop-color="#9C8D77" stop-opacity="1" />
+			<stop offset="25.9%" stop-color="#C7B9A7" stop-opacity="1" />
+			<stop offset="41.6%" stop-color="#E5DAC9" stop-opacity="1" />
+			<stop offset="54.5%" stop-color="#F8EEDE" stop-opacity="1" />
+			<stop offset="63%" stop-color="#FFF5E6" stop-opacity="1" />
+			<stop offset="70.7%" stop-color="#FCF2E2" stop-opacity="1" />
+			<stop offset="77.9%" stop-color="#F4E8D7" stop-opacity="1" />
+			<stop offset="84.9%" stop-color="#E7D9C4" stop-opacity="1" />
+			<stop offset="91.7%" stop-color="#D4C2AA" stop-opacity="1" />
+			<stop offset="98.4%" stop-color="#BCA688" stop-opacity="1" />
+			<stop offset="100%" stop-color="#B59E7F" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_18" mask-type="alpha">
+			<path d="M527 -67 Q531 -71 541 -82.5 Q551 -94 564 -107.5 Q577 -121 588.5 -131 Q600 -141 606 -141 Q617 -141 625.5 -128.5 Q634 -116 646 -114 Q654 -114 659.5 -105.5 Q665 -97 671 -88 Q677 -79 687 -77 Q697 -75 703 -65 Q709 -55 716 -44.5 Q723 -34 733 -30 Q749 -24 761 -8 Q773 8 788 15 Q803 23 812.5 41 Q822 59 837 66 Q856 75 865 86 Q874 97 881 106.5 Q888 116 900 117 Q921 120 929 130 Q937 140 940 150.5 Q943 161 950 164 Q968 170 980.5 186 Q993 202 1010 210 Q1022 216 1019 231.5 Q1016 247 1016 256 Q1016 265 1011.5 276.5 Q1007 288 998 295 Q990 302 982 315 Q974 328 960 335 Q946 343 934 352.5 Q922 362 897 364 Q884 365 873.5 357.5 Q863 350 851 340 Q840 329 828 323.5 Q816 318 807 306 Q791 285 774.5 279.5 Q758 274 750 260 Q745 250 737.5 246 Q730 242 721 236 Q712 230 703 215 Q696 203 686.5 197 Q677 191 666.5 184.5 Q656 178 645 164 Q634 149 621.5 143.5 Q609 138 596.5 132 Q584 126 572 110 Q559 94 548.5 88.5 Q538 83 528.5 78 Q519 73 508 58 Q498 43 487 37 Q476 31 468 27 Q460 23 459 15 Q458 8 466.5 -4 Q475 -16 488 -29 Q501 -42 512 -52.5 Q523 -63 527 -67 Z" id="tx-c26" style="fill:white;" />
+		</mask>
+		<radialGradient id="gradient_11" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(589, 0, 0, 589, -349, -435)" cx="0" cy="0" r="1">
+			<stop offset="26.6%" stop-color="#FFE8CC" stop-opacity="0" />
+			<stop offset="27.2%" stop-color="#FFDFBA" stop-opacity="0.0196078431372549" />
+			<stop offset="29.1%" stop-color="#FFC88F" stop-opacity="0.0666666666666667" />
+			<stop offset="31.1%" stop-color="#FFB568" stop-opacity="0.117647058823529" />
+			<stop offset="33.2%" stop-color="#FFA448" stop-opacity="0.172549019607843" />
+			<stop offset="35.5%" stop-color="#FF962E" stop-opacity="0.231372549019608" />
+			<stop offset="38%" stop-color="#FF8C19" stop-opacity="0.294117647058824" />
+			<stop offset="40.9%" stop-color="#FF850B" stop-opacity="0.364705882352941" />
+			<stop offset="44.3%" stop-color="#FF8003" stop-opacity="0.454901960784314" />
+			<stop offset="50%" stop-color="#FF7F00" stop-opacity="0.6" />
+			<stop offset="55.9%" stop-color="#FF8003" stop-opacity="0.454901960784314" />
+			<stop offset="59.4%" stop-color="#FF850B" stop-opacity="0.364705882352941" />
+			<stop offset="62.3%" stop-color="#FF8C19" stop-opacity="0.294117647058824" />
+			<stop offset="64.9%" stop-color="#FF962E" stop-opacity="0.231372549019608" />
+			<stop offset="67.2%" stop-color="#FFA448" stop-opacity="0.172549019607843" />
+			<stop offset="69.4%" stop-color="#FFB568" stop-opacity="0.117647058823529" />
+			<stop offset="71.5%" stop-color="#FFC88F" stop-opacity="0.0666666666666667" />
+			<stop offset="73.4%" stop-color="#FFDFBA" stop-opacity="0.0196078431372549" />
+			<stop offset="74.1%" stop-color="#FFE8CC" stop-opacity="0" />
+		</radialGradient>
+		<mask id="mask_19" mask-type="alpha">
+			<path d="M457 -24 Q457 -30 466.5 -47 Q476 -64 488.5 -80.5 Q501 -97 511 -102 Q522 -107 527 -113.5 Q532 -120 539.5 -125.5 Q547 -131 565 -135 Q579 -138 585.5 -143.5 Q592 -149 606 -141 Q611 -139 598.5 -121 Q586 -103 564.5 -79 Q543 -55 520 -31.5 Q497 -8 480 7 Q463 22 460 20 Q451 14 454 -0.5 Q457 -15 457 -24 Z" id="tx-c28" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_12" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-20.397003173827, -23.0909500122075, 23.0909500122075, -20.397003173827, 522.602996826171, -72.0909500122066)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="10.5%" stop-color="#AD8D61" stop-opacity="1" />
+			<stop offset="31.3%" stop-color="#AF9065" stop-opacity="1" />
+			<stop offset="50.9%" stop-color="#B69870" stop-opacity="1" />
+			<stop offset="69.9%" stop-color="#C0A683" stop-opacity="1" />
+			<stop offset="88.4%" stop-color="#CFB99E" stop-opacity="1" />
+			<stop offset="100%" stop-color="#DBC8B2" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_20" mask-type="alpha">
+			<path d="M495 -27 Q503 -30 506.5 -41.5 Q510 -53 527 -63 Q540 -69 544 -75.5 Q548 -82 551.5 -89 Q555 -96 567 -104 Q570 -107 575.5 -118 Q581 -129 589 -137.5 Q597 -146 606 -141 Q618 -135 614 -123.5 Q610 -112 610 -103 Q609 -94 602.5 -82 Q596 -70 585 -62 Q576 -55 571 -39.5 Q566 -24 550 -16 Q540 -11 534.5 -5.5 Q529 0 521 5.5 Q513 11 495 15 Q480 18 473.5 21.5 Q467 25 460 20 Q451 14 461.5 -1.5 Q472 -17 495 -27 Z" id="tx-c30" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_13" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-72.2768554687495, 84.5380992889408, -84.5380992889408, -72.2768554687495, 549.72314453125, -45.46190071106)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#AD8D61" stop-opacity="1" />
+			<stop offset="10%" stop-color="#B79A73" stop-opacity="1" />
+			<stop offset="32%" stop-color="#CBB395" stop-opacity="1" />
+			<stop offset="50.1%" stop-color="#D7C2AA" stop-opacity="1" />
+			<stop offset="62%" stop-color="#DBC8B2" stop-opacity="1" />
+			<stop offset="70.9%" stop-color="#D9C5AE" stop-opacity="1" />
+			<stop offset="79.2%" stop-color="#D3BDA3" stop-opacity="1" />
+			<stop offset="87.2%" stop-color="#C8AF90" stop-opacity="1" />
+			<stop offset="95%" stop-color="#B99C76" stop-opacity="1" />
+			<stop offset="100%" stop-color="#AD8D61" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_21" mask-type="alpha">
+			<path d="M506 -41 Q495 -22 496.5 -14.5 Q498 -7 498 -7 Q498 -7 494.5 -15 Q491 -23 506 -41 Z" id="tx-c32" style="fill:white;" />
+		</mask>
+		<mask id="mask_22" mask-type="alpha">
+			<path d="M474 -46 Q487 -33 493.5 -32 Q500 -31 500 -31 Q500 -31 492.5 -30.5 Q485 -30 474 -46 Z M489 -59 Q506 -53 512 -55 Q518 -57 518 -57 Q518 -57 511.5 -53 Q505 -49 489 -59 Z M523 -91 Q530 -74 528.5 -68.5 Q527 -63 527 -63 Q527 -63 530.5 -69 Q534 -75 523 -91 Z M531 -102 Q543 -88 543 -82 Q543 -76 543 -76 Q543 -76 544.5 -82.5 Q546 -89 531 -102 Z M546 -115 Q557 -116 561.5 -109.5 Q566 -103 566 -103 Q566 -103 562.5 -110.5 Q559 -118 546 -115 Z" id="tx-c33" style="fill:white;" />
+		</mask>
+		<mask id="mask_23" mask-type="alpha">
+			<path d="M587 -109 Q572 -107 565 -102 Q558 -97 558 -97 Q558 -97 565 -103.5 Q572 -110 587 -109 Z M548 -83 Q539 -70 538.5 -62 Q538 -54 538 -54 Q538 -54 537.5 -63 Q537 -72 548 -83 Z" id="tx-c34" style="fill:white;" />
+		</mask>
+		<mask id="mask_24" mask-type="alpha">
+			<path d="M627 95 Q640 123 652 137.5 Q664 152 674.5 159.5 Q685 167 693.5 174 Q702 181 708 193 Q702 184 691.5 179.5 Q681 175 668.5 167.5 Q656 160 645 143.5 Q634 127 627 95 Z M498 30 Q524 55 542.5 59.5 Q561 64 574.5 63.5 Q588 63 600 74 Q592 69 581 70.5 Q570 72 556.5 72.5 Q543 73 528 64.5 Q513 56 498 30 Z M803 275 Q824 299 840.5 310 Q857 321 870 325.5 Q883 330 893.5 334 Q904 338 913 348 Q905 341 893 340 Q881 339 866.5 335.5 Q852 332 836 319 Q820 306 803 275 Z M722 199 Q747 225 764.5 236.5 Q782 248 795.5 251.5 Q809 255 819.5 259 Q830 263 841 274 Q832 266 820.5 265.5 Q809 265 794 262.5 Q779 260 761 246.5 Q743 233 722 199 Z M558 -44 Q577 -19 592.5 -7 Q608 5 620.5 10.5 Q633 16 643.5 20.5 Q654 25 663 35 Q655 28 643 25.5 Q631 23 617 18.5 Q603 14 587.5 0.5 Q572 -13 558 -44 Z M704 -25 Q684 -52 668 -64.5 Q652 -77 638.5 -82 Q625 -87 613.5 -91.5 Q602 -96 593 -108 Q601 -100 614 -98 Q627 -96 643 -92 Q659 -88 674.5 -73.5 Q690 -59 704 -25 Z M912 171 Q894 146 878 134.5 Q862 123 849.5 119 Q837 115 826 111 Q815 107 807 96 Q814 104 826.5 105 Q839 106 854 109 Q869 112 884 125.5 Q899 139 912 171 Z M991 259 Q978 226 965 211.5 Q952 197 941 188.5 Q930 180 924 166 Q930 176 944 184 Q958 192 972 208 Q986 224 991 259 Z M703 -4 Q730 13 743.5 27.5 Q757 42 763 54.5 Q769 67 774 78 Q779 89 789 99 Q782 90 780 77 Q778 64 772.5 49 Q767 34 751.5 20 Q736 6 703 -4 Z M595 -45 Q627 -35 644.5 -23.5 Q662 -12 672 -1 Q682 10 690 19 Q698 28 712 33 Q702 28 695 16.5 Q688 5 678 -8.5 Q668 -22 649 -32.5 Q630 -43 595 -45 Z M707 83 Q741 96 755.5 107.5 Q770 119 780.5 129 Q791 139 811 147 Q801 140 789 126.5 Q777 113 758.5 100 Q740 87 707 83 Z M970 307 Q948 277 933 265.5 Q918 254 906.5 246.5 Q895 239 881 220 Q890 229 905.5 237 Q921 245 938 260.5 Q955 276 970 307 Z M814 171 Q830 200 843 214 Q856 228 867.5 236 Q879 244 889 253 Q899 262 909 280 Q899 269 880.5 259.5 Q862 250 843 231 Q824 212 814 171 Z M854 261 Q878 287 893 295.5 Q908 304 920 309.5 Q932 315 947 331 Q937 324 921.5 319 Q906 314 888.5 302 Q871 290 854 261 Z M839 159 Q870 170 886.5 182 Q903 194 911.5 205.5 Q920 217 927.5 226.5 Q935 236 948 241 Q938 236 932.5 224 Q927 212 918.5 198 Q910 184 892 173 Q874 162 839 159 Z M825 237 Q799 216 786 200.5 Q773 185 766.5 173 Q760 161 754.5 151 Q749 141 738 132 Q746 139 749.5 150.5 Q753 162 759 176 Q765 190 779.5 205.5 Q794 221 825 237 Z M681 68 Q647 66 627.5 57.5 Q608 49 596.5 38 Q585 27 575 18.5 Q565 10 550 9 Q561 11 570 24 Q579 37 591.5 50.5 Q604 64 625 70.5 Q646 77 681 68 Z M751 198 Q721 174 709.5 154 Q698 134 691.5 118 Q685 102 673 91 Q682 101 687 121 Q692 141 705 162.5 Q718 184 751 198 Z" id="tx-c35" style="fill:white;" />
+		</mask>
+		<mask id="mask_25" mask-type="alpha">
+			<path d="M850.38 122.88 Q844.38 128.88 827.88 120.88 Q811.38 112.88 792.38 96.38 Q773.38 79.88 756.88 60.88 Q740.38 41.88 732.38 25.88 Q724.38 9.88 731.38 2.88 Q738.38 -3.12 754.38 4.88 Q770.38 12.88 789.38 29.38 Q808.38 45.88 824.88 64.88 Q841.38 83.88 849.38 99.88 Q857.38 115.88 850.38 122.88 Z" id="tx-c36" style="fill:white;" />
+		</mask>
+		<radialGradient id="gradient_14" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(84, 0, 0, 84, -600, 308)" cx="0" cy="0" r="1">
+			<stop offset="34.6%" stop-color="#5C3100" stop-opacity="0.501960784313725" />
+			<stop offset="42.2%" stop-color="#733D00" stop-opacity="0.411764705882353" />
+			<stop offset="57.4%" stop-color="#9B5300" stop-opacity="0.231372549019608" />
+			<stop offset="69.4%" stop-color="#B46000" stop-opacity="0.0862745098039216" />
+			<stop offset="76.8%" stop-color="#BD6500" stop-opacity="0" />
+		</radialGradient>
+		<mask id="mask_26" mask-type="alpha">
+			<path d="M824 81 Q821 85 811 79 Q801 73 790.5 62.5 Q780 52 773.5 42 Q767 32 771 28 L970 -167 Q973 -171 983 -165 Q993 -159 1003.5 -148.5 Q1014 -138 1020.5 -128 Q1027 -118 1023 -114 L824 81 Z" id="tx-c38" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_15" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-27.2500000000012, -27.25, 27.25, -27.2500000000012, 896.750000000001, -43.25)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#FFBE5C" stop-opacity="1" />
+			<stop offset="27.7%" stop-color="#FFDCAB" stop-opacity="1" />
+			<stop offset="28.2%" stop-color="#FEDAA9" stop-opacity="1" />
+			<stop offset="38.2%" stop-color="#F3C284" stop-opacity="1" />
+			<stop offset="48.6%" stop-color="#E9AD65" stop-opacity="1" />
+			<stop offset="59.5%" stop-color="#E29D4E" stop-opacity="1" />
+			<stop offset="71.1%" stop-color="#DD923D" stop-opacity="1" />
+			<stop offset="83.9%" stop-color="#DA8B33" stop-opacity="1" />
+			<stop offset="100%" stop-color="#D98930" stop-opacity="1" />
+		</linearGradient>
+		<mask id="mask_27" mask-type="alpha">
+			<path d="M824 81 Q820 86 809.5 80 Q799 74 788.5 63.5 Q778 53 772.5 42.5 Q767 32 771 28 L970 -167 Q973 -171 983 -165 Q993 -159 1003.5 -148.5 Q1014 -138 1020.5 -128 Q1027 -118 1023 -114 L824 81 Z" id="tx-c40" style="fill:white;" />
+		</mask>
+		<linearGradient id="gradient_16" gradientUnits="userSpaceOnUse" spreadMethod="pad" gradientTransform="matrix(-106.748840332018, 106.249999999997, -106.249999999997, -106.748840332018, 896.251159667955, -42.7499999999972)" x1="-1" y1="0" x2="1" y2="0">
+			<stop offset="77.6%" stop-color="#FFBE5C" stop-opacity="0" />
+			<stop offset="100%" stop-color="#A65900" stop-opacity="1" />
+		</linearGradient>
+	</defs>
+	<g transform="matrix(1, 0, 0, -1, 0, 851.608952702703)">
+		<g id="Group">
+			<g mask="url(#mask_1)">
+				<g transform="matrix(-0.712700009346008, -0.701499998569489, -0.649399995803833, 0.638000011444092, 0, 0)">
+					<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle" style="fill:url(#gradient_1);" />
+				</g>
+			</g>
+		</g>
+		<g id="Group 1">
+			<g mask="url(#mask_2)">
+				<g transform="matrix(0.739799976348877, 0.672800004482269, -0.137600004673004, 0.146899998188019, 0, 0)">
+					<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 1" style="fill:url(#gradient_2);" />
+				</g>
+			</g>
+		</g>
+		<g id="Group 2">
+			<g mask="url(#mask_3)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 2" style="fill:#403131;fill-opacity:0.101960784313725;" />
+			</g>
+		</g>
+		<g id="Group 3">
+			<g mask="url(#mask_4)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 3" style="fill:#403131;fill-opacity:0.101960784313725;" />
+			</g>
+		</g>
+		<g id="Group 4">
+			<g mask="url(#mask_5)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 4" style="fill:#403131;fill-opacity:0.2;" />
+			</g>
+		</g>
+		<g id="Group 5">
+			<g mask="url(#mask_6)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 5" style="fill:#403131;fill-opacity:0.101960784313725;" />
+			</g>
+		</g>
+		<g id="Group 6">
+			<g mask="url(#mask_7)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 6" style="fill:#403131;fill-opacity:0.101960784313725;" />
+			</g>
+		</g>
+		<g id="Group 7">
+			<g mask="url(#mask_8)">
+				<g transform="matrix(-0.708000004291534, -0.706200003623962, -0.188500002026558, 0.187999993562698, 0, 0)">
+					<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 7" style="fill:url(#gradient_3);" />
+				</g>
+			</g>
+		</g>
+		<g id="Group 8">
+			<g mask="url(#mask_9)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 8" style="fill:url(#gradient_4);" />
+			</g>
+		</g>
+		<g id="Group 9">
+			<g mask="url(#mask_10)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 9" style="fill:url(#gradient_5);" />
+			</g>
+		</g>
+		<g id="Group 10">
+			<g mask="url(#mask_11)">
+				<g transform="matrix(-0.708199977874756, -0.705999970436096, -0.641499996185303, 0.64029997587204, 0, 0)">
+					<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 10" style="fill:url(#gradient_6);" />
+				</g>
+			</g>
+		</g>
+		<g id="Group 11">
+			<g mask="url(#mask_12)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 11" style="fill:#750600;fill-opacity:0.101960784313725;" />
+			</g>
+		</g>
+		<g id="Group 12">
+			<g mask="url(#mask_13)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 12" style="fill:#FFE7BD;fill-opacity:0.101960784313725;" />
+			</g>
+		</g>
+		<g id="Group 13">
+			<g mask="url(#mask_14)">
+				<g transform="matrix(-0.708000004291534, -0.706200003623962, -0.188500002026558, 0.187999993562698, 275.468994140625, -271.406005859375)">
+					<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 13" style="fill:url(#gradient_7);" />
+				</g>
+			</g>
+		</g>
+		<g id="Group 14">
+			<g mask="url(#mask_15)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 14" style="fill:url(#gradient_8);" />
+			</g>
+		</g>
+		<g id="Group 15">
+			<g mask="url(#mask_16)">
+				<rect x="-3724.53" y="-4271.41" width="8000" height="8000" id="Rectangle 15" style="fill:url(#gradient_9);" />
+			</g>
+		</g>
+		<g id="Group 16">
+			<g mask="url(#mask_17)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 16" style="fill:url(#gradient_10);" />
+			</g>
+		</g>
+		<g id="Group 17">
+			<g mask="url(#mask_18)">
+				<g transform="matrix(-0.698000013828278, -0.696399986743927, -0.708100020885468, 0.706200003623962, 0, 0)">
+					<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 17" style="fill:url(#gradient_11);" />
+				</g>
+			</g>
+		</g>
+		<g id="Group 18">
+			<g mask="url(#mask_19)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 18" style="fill:url(#gradient_12);" />
+			</g>
+		</g>
+		<g id="Group 19">
+			<g mask="url(#mask_20)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 19" style="fill:url(#gradient_13);" />
+			</g>
+		</g>
+		<g id="Group 20">
+			<g mask="url(#mask_21)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 20" style="fill:#AD8D61;" />
+			</g>
+		</g>
+		<g id="Group 21">
+			<g mask="url(#mask_22)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 21" style="fill:#AD8D61;" />
+			</g>
+		</g>
+		<g id="Group 22">
+			<g mask="url(#mask_23)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 22" style="fill:#AD8D61;" />
+			</g>
+		</g>
+		<g id="Group 23">
+			<g mask="url(#mask_24)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 23" style="fill:#755F42;fill-opacity:0.0509803921568627;" />
+			</g>
+		</g>
+		<g id="Group 24">
+			<g mask="url(#mask_25)">
+				<g transform="matrix(-0.708000004291534, -0.706200003623962, -0.188500002026558, 0.187999993562698, 424.375, -418.125)">
+					<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 24" style="fill:url(#gradient_14);" />
+				</g>
+			</g>
+		</g>
+		<g id="Group 25">
+			<g mask="url(#mask_26)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 25" style="fill:url(#gradient_15);" />
+			</g>
+		</g>
+		<g id="Group 26">
+			<g mask="url(#mask_27)">
+				<rect x="-4000" y="-4000" width="8000" height="8000" id="Rectangle 26" style="fill:url(#gradient_16);" />
+			</g>
+		</g>
+	</g>
+</svg>
